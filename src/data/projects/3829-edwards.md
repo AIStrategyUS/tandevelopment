@@ -6,7 +6,7 @@ sqft: 2600
 beds: 4
 baths: 4.5
 year: 2027
-status: "Under Construction"
+status: "Available"
 heroImage: "/images/projects/3829-edwards/hero-1537x1600.jpg"
 heroImageAlt: "Rendering of a home on Edwards Avenue with a brick lower level and a black board-and-batten gable above"
 gallery:
