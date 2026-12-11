@@ -22,6 +22,7 @@ function findProject(slug: string) {
 const featuredLarge = findProject('3819-edwards');
 const featuredA = findProject('3827-edwards');
 const featuredB = findProject('3829-edwards');
+const featuredC = findProject('1213-shiloh-dr');
 
 const processSteps = [
   {
@@ -112,6 +113,9 @@ const jsonLd = {
         </div>
         <div class="featured-grid__item featured-grid__item--b fade-up">
           <ProjectCard project={featuredB} imageWidth={1600} imageHeight={900} />
+        </div>
+        <div class="featured-grid__item featured-grid__item--c fade-up">
+          <ProjectCard project={featuredC} imageWidth={1600} imageHeight={900} />
         </div>
       </div>
     </div>
@@ -309,7 +313,11 @@ const jsonLd = {
   }
 
   .featured-grid__item--b {
-    grid-column: span 6;
+    grid-column: span 3;
+  }
+
+  .featured-grid__item--c {
+    grid-column: span 3;
   }
 
   @media (max-width: 860px) {
@@ -319,7 +327,8 @@ const jsonLd = {
 
     .featured-grid__item--large,
     .featured-grid__item--a,
-    .featured-grid__item--b {
+    .featured-grid__item--b,
+    .featured-grid__item--c {
       grid-column: auto;
     }
   }
