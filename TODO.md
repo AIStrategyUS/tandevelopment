@@ -15,6 +15,14 @@ Three projects, all neighborhood "Inglewood": `3819-edwards`, `3827-edwards`, `3
 2. **Neighborhood** - neither document names a neighborhood. I assumed "Inglewood" since both addresses are on the same short stretch of Edwards Ave as the confirmed-Inglewood 3819 listing. Very likely correct, but not explicitly confirmed.
 3. The gallery images on both project pages are **photorealistic renderings from the design deck, not construction photos** - the pages already carry a visible "Renderings shown" note (see `src/pages/portfolio/[slug].astro`) since both stages are pre-construction, but replace them with real photos once each home is built.
 
+## 1213 Shiloh Dr (added 2026-12-11)
+
+`src/data/projects/1213-shiloh-dr.md`, status Under Construction, West Meade, 4,900 sqft, 4 bed, 5.5 bath (all as provided by Nic). The two images come from `tan-development projects/1213 Shiloh Dr/` and are planning renderings, not construction photos. Open items:
+1. **Year** - the schema requires one and none was given. I used 2027 to match 3827 and 3829. Confirm the real expected completion year.
+2. **Rendering source and rights** - who produced these two renderings is not stated. Confirm Tan Development can publish them.
+3. **Features shown in the renderings** (rear pool, putting greens, front gate and circular drive) are not stated as part of the build, so the page copy does not claim them. The rear rendering's alt text only describes what is pictured. Confirm what is actually planned before mentioning any of them.
+4. Swap in real photos as construction progresses. The gallery currently has one image.
+
 ## Process page photos (real renderings, reused from the design decks)
 
 `src/pages/process/index.astro` now shows two real renderings from the Amna Design decks: the 3827 Edwards exterior twilight rendering under "Land & Design," and the 3829 Edwards kitchen rendering under "Build." Both carry a visible caption saying they're renderings from a current project, not documentary progress photos of that specific stage. Two things worth deciding:
