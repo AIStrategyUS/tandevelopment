@@ -5,7 +5,7 @@ neighborhood: "Inglewood"
 sqft: 2600
 beds: 4
 baths: 4.5
-year: 2027
+year: 2026
 status: "Available"
 heroImage: "/images/projects/3829-edwards/listing-hero-1600x1066.jpg"
 heroImageAlt: "Dining table with cane-back chairs and an arched doorway, with the kitchen island beyond"
