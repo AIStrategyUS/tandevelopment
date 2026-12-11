@@ -17,10 +17,10 @@ Three projects, all neighborhood "Inglewood": `3819-edwards`, `3827-edwards`, `3
 
 ## 1213 Shiloh Dr (added 2026-12-11)
 
-`src/data/projects/1213-shiloh-dr.md`, status Under Construction, West Meade, 4,900 sqft, 4 bed, 5.5 bath (all as provided by Nic). The two images come from `tan-development projects/1213 Shiloh Dr/` and are planning renderings, not construction photos. Open items:
-1. **Year** - the schema requires one and none was given. I used 2027 to match 3827 and 3829. Confirm the real expected completion year.
+`src/data/projects/1213-shiloh-dr.md`, status Under Construction, West Meade, 4,900 sqft, 4 bed, 5 bath (all as provided by Nic). Nic also confirmed 2026-12-11 that the home will have a pool, spa, outdoor living with a pass-through fireplace, an outdoor kitchen, a gym, a cold plunge, a sauna, and a pre-wired home theater; the page copy lists these. The two images come from `tan-development projects/1213 Shiloh Dr/` and are planning renderings, not construction photos. Open items:
+1. **Year** - Nic confirmed keeping 2027 (2026-12-11), so this is settled.
 2. **Rendering source and rights** - who produced these two renderings is not stated. Confirm Tan Development can publish them.
-3. **Features shown in the renderings** (rear pool, putting greens, front gate and circular drive) are not stated as part of the build, so the page copy does not claim them. The rear rendering's alt text only describes what is pictured. Confirm what is actually planned before mentioning any of them.
+3. **Other features shown in the renderings** (putting greens, front gate and circular drive) have not been confirmed as part of the build, so the page copy does not claim them. Confirm before mentioning any of them. Also confirm where the gym, cold plunge, sauna and home theater sit in the plans, since the copy does not say.
 4. Swap in real photos as construction progresses. The gallery currently has one image.
 
 ## Process page photos (real renderings, reused from the design decks)
