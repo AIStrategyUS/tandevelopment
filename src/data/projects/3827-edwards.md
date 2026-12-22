@@ -34,8 +34,8 @@ gallery:
     alt: "Covered back porch with wood columns and seating overlooking the trees"
   - src: "/images/projects/3827-edwards/mls-12-1600x1066.jpg"
     alt: "Fenced backyard looking back toward the house"
-description: "A two-unit home on Edwards Avenue with mirrored gables, painted brick, and a shared two-car garage, now available."
+description: "A home on Edwards Avenue with cream board-and-batten siding over light brick and a two-car garage, now available."
 order: 7
 ---
 
-This Edwards Avenue project pairs two mirrored homes under one roofline, painted brick with black windows and black French entry doors, and stained wood porch posts at each entrance. Inside, we are running a warm, neutral palette with white oak floors, honed stone counters in the kitchen, and a freestanding soaking tub in the primary bath. Each home gets three additional bedrooms with their own bath. This home is now available, listed with Carletello & Co.
+This Edwards Avenue home pairs cream board-and-batten siding with light brick, black double front doors, and a two-car garage. Inside, a two-story entry hall leads through an arched hallway to a kitchen with a large quartzite island and a plaster-finish hood, open to a vaulted great room with a linear fireplace. The palette is warm and neutral, with white oak floors throughout the main living spaces. The primary suite is on the main level, with a freestanding soaking tub and walk-in shower, and three more bedrooms upstairs each have their own bath. A covered back porch looks over a fenced backyard. This home is now available, listed with Carletello & Co.
