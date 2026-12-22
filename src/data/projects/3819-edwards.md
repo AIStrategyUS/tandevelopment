@@ -38,4 +38,4 @@ description: "A four-bedroom modern farmhouse in Inglewood, built in 2026 with b
 order: 1
 ---
 
-This Inglewood home pairs white board-and-batten siding with a mixed brick facade and black steel windows, the same material language we use across our builds. The main level holds an open kitchen, living, and dining space along with the primary suite, so day to day living does not require a set of stairs. Upstairs, three more bedrooms each have their own bath. A covered back deck looks over a fenced yard, shaded by mature trees on a quiet Inglewood street just minutes from downtown.
+This Inglewood home pairs white board-and-batten siding with a mixed brick facade and black steel windows. The main level holds an open kitchen, living, and dining space along with the primary suite, so day to day living does not require a set of stairs. Upstairs, three more bedrooms each have their own bath. A covered back deck looks over a fenced yard, shaded by mature trees on a quiet Inglewood street just minutes from downtown.
